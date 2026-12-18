@@ -27,7 +27,7 @@ vgvhggghythgttgtthtgtgtutuggygghhgb<p align="center">
   <a href="https://www.linkedin.com/in/jhonathancarvalho/">
     <img src="https://img.shields.io/badge/LinkedIn-512BD4?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://wa.me/393928312228">
+  <a href="https://wa.me/393928312228b">
     <img src="https://img.shields.io/badge/WhatsApp-512BD4?style=flat&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
   </a>
 </p>
